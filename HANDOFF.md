@@ -27,20 +27,28 @@
 | hongkong-flights.md | 홍콩 항공권 (할인코드 3HAFLT3) | O (트립닷컴·클룩) | 발행됨 (224467813897), 11/7 보강판(가기 좋은 시기·2027 피할 시기) 제공 |
 | goesan-mungwang-ginkgo.md | 괴산 문광저수지 은행나무 | X | 발행 여부 미확인 |
 | goesan-pinkmuhly.md | 괴산 핑크힐 글라스정원 핑크뮬리 | X | 초안 제공 (방문일 11/1로 가정) |
-| gyeonggi-chonkangs-best10.md | 경기도 촌캉스 숙소 BEST 10 (겨울판) | O (여기어때) | 초안 제공 |
+| gyeonggi-chonkangs-best10.md | 경기도 촌캉스 숙소 BEST 10 (겨울판) | O (여기어때) | 발행됨 |
 | yellowballoon-tours.md | 노랑풍선 당일 버스투어 + 시티투어 | X | 미발행 → korea-day-bus-tour-winter.md로 통합 |
-| incheon-jeil-fishing.md | 인천제일바다낚시 | X | 초안 제공 (쭈갑 시즌 11/30까지) |
+| incheon-jeil-fishing.md | 인천제일바다낚시 | X | 발행됨 |
 | korea-grand-festival-travel.md | 코리아 그랜드 페스티벌 여행 혜택 | X | 발행됨 (224468399778). 남은 것: "내일" → 날짜로, 기준일 문구, 네이버 항공 조건 보강 |
 | zoomzoomtour-promo.md | 줌줌투어 감사절 프로모션 | O (줌줌투어) | 보류 — 11/7 개인정보 유출 주장 글 있음, 공식 확인 후 발행 결정 |
-| kakao-travel-insurance.md | 카카오 여행자보험 후기 (태국 폰 침수 20만원 보상) | X (보험은 제휴 불가) | 초안 제공 |
+| kakao-travel-insurance.md | 카카오 여행자보험 후기 (태국 폰 침수 20만원 보상) | X (보험은 제휴 불가) | 발행됨 |
 | gangnam-women-only-sauna.md | 강남 여성전용 사우나 5곳 | X | 모바일 형식 최신판 제공 |
 | seoul-women-only-sauna.md | 서울 15곳 버전 (2편 소재) | X | 보관용 |
 | korea-day-bus-tour-winter.md | 국내 당일 버스투어 — 마이리얼트립 기준만 (노랑풍선 언급 X, 1만원대·단풍 막차·겨울·신년일출, 11/20) | O (마이리얼트립 3개: 문경·태백·신년일출) | 11/20 발행 예정 초안 |
 | tsushima-vs-fukuoka-weekend.md | 서울 출발 주말 대마도 vs 후쿠오카 비용 비교 (11/28~29) | O (트립닷컴 항공권 + 마이리얼트립 배편·패키지) | 초안 — 항공권 실가격 사용자 조회 필요 |
-| ktx-delay-compensation.md | KTX 지연 보상 기준 (8월 개정 90분 75%·2시간 100%, 준법투쟁 11/23~) | X | 초안 제공 |
-| knps-reservation-guide.md | 국립공원 예약 총정리 (대피소·야영장 추첨, 카카오톡, 탐방예약제, 산불 통제) | X | 초안 제공 (11/22) |
+| ktx-delay-compensation.md | KTX 지연 보상 기준 (8월 개정 90분 75%·2시간 100%, 준법투쟁 11/23~) | X | 발행됨 (224485892886) |
+| knps-reservation-guide.md | 국립공원 예약 총정리 (대피소·야영장 추첨, 카카오톡, 탐방예약제, 산불 통제) | X | 발행됨 (224487181251) |
 | osaka-namba-unagi-nakasho.md | 오사카 난바 장어덮밥 장어의 나카쇼우 난바점 (2026-08 동생과, USJ 여행) | O (포즈호텔 트립닷컴 + USJ 익스프레스 클룩) | 초안 제공. 예약 없이 바 자리, 촬영 OK, 우마키 비추, 한국인 알바 |
-| seoul-solo-sauna.md | 서울 1인 사우나 4곳 + 고온 보너스 (2026-11) | X | 초안 제공 (찾아보고 비교한 프레임) |
+| seoul-solo-sauna.md | 서울 1인 사우나 4곳 + 고온 보너스 (2026-11) | X | 발행됨 |
+
+| vivaldi-park-lift-ticket.md | 비발디파크 리프트권 오픈특가 | O (마리트 2) | 발행됨 (224495933008) |
+| vivaldi-park-nearby-stay.md | 비발디파크 근처 숙소 5곳 | O (여기어때·야놀자) | 발행됨 (224495997799) |
+| goblin-10th-trip-course.md | 도깨비 10주년 여행 코스 | O | 사용자가 안 쓰기로 함 (11/29) |
+| ski-lift-ticket-roundup-2627.md | 26/27 스키장 리프트권 총정리 | O (마리트 5) | 초안 (11/29) |
+| hanoi-sapa/09-all-day-retreat-spa.md | 하노이 올데이 리트릿 스파 | X | 발행됨 (224497218382) |
+
+- 발행 글 목록 확인 방법: m.blog.naver.com/api/blogs/pothun0504/post-list?categoryNo=0&itemCount=24&page=1 (Referer m.blog.naver.com 필요) — 상태 묻기 전에 이걸로 먼저 확인
 
 ## 사용자 실제 경험 메모
 - 2026-08 오사카 (여자 둘): USJ 입장권 트립닷컴, 익스프레스 패스 4 ~마인카트&죠스~ 클룩(¥22,800). 동키콩 최고, 해리포터 좋음, 마리오카트 쏘쏘, 죠스 아이용
@@ -76,3 +84,6 @@
 - 거리가 있는 만큼 저렴, 친절, 깨끗, 마사지 솜씨 좋음 — "진짜 완벽한 스파"
 - 글 작성 요청 오면: 구글맵에서 주소·영업시간·가격 공식 정보 먼저 확인, 사진 받아서 진행
 - ⑧ 문묘 글: 영수증·메뉴판 없음(비빔면 정식 메뉴명 미확인 유지), "7월 말" 표기 OK
+
+- 2026-01-10 비발디파크 스키 (지난 시즌): 외부 렌탈샵(더 싸서), 비발디 리조트 숙박(편의점·고깃집·창밖 야간 슬로프 뷰), 하루 종일 + 야간 눈
+- 3hoursahead 12월 키워드 글: 유료(크리에이터 전용)라 1번 '지역별 크리스마스 마켓'만 확인됨
