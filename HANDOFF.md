@@ -46,6 +46,8 @@
 | vivaldi-park-nearby-stay.md | 비발디파크 근처 숙소 5곳 | O (여기어때·야놀자) | 발행됨 (224495997799) |
 | goblin-10th-trip-course.md | 도깨비 10주년 여행 코스 | O | 사용자가 안 쓰기로 함 (11/29) |
 | ski-lift-ticket-roundup-2627.md | 26/27 스키장 리프트권 총정리 | O (마리트 5) | 초안 (11/29) |
+| jisan-ski-resort.md | 지산리조트 (전직 강사 경험, 설질·대회, 패트롤, 마리트 강습 링크) | O (마리트 강습) | 보류 — 12월 중순 개장 후 발행 (개장일·얼리버드 가격 업데이트 필요) |
+| ski-shuttle-from-seoul.md | 차 없이 스키장 가는 법 (KKday 셔틀 3곳) | O (KKday) | 초안 (11/29) |
 | hanoi-sapa/09-all-day-retreat-spa.md | 하노이 올데이 리트릿 스파 | X | 발행됨 (224497218382) |
 
 - 발행 글 목록 확인 방법: m.blog.naver.com/api/blogs/pothun0504/post-list?categoryNo=0&itemCount=24&page=1 (Referer m.blog.naver.com 필요) — 상태 묻기 전에 이걸로 먼저 확인
