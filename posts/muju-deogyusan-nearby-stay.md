@@ -4,7 +4,7 @@
 
 [수식: 세시간전 공정위 문구 — 본문 맨 첫 줄]
 
-[사진: 썸네일 — assets/thumbs/muju-nearby-stay-thumb.jpg (지산 강습 때 찍은 아이 뒷모습 사진, 첫 사진 = 홈판 썸네일)]
+[사진: 썸네일 — assets/thumbs/muju-nearby-stay-thumb.jpg (지난 시즌 비발디파크 야간 슬로프 108번, 첫 사진 = 홈판 썸네일)]
 
 **📌 핵심만 먼저!**
 
