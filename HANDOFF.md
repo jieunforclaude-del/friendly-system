@@ -28,7 +28,7 @@
 | goesan-mungwang-ginkgo.md | 괴산 문광저수지 은행나무 | X | 발행 여부 미확인 |
 | goesan-pinkmuhly.md | 괴산 핑크힐 글라스정원 핑크뮬리 | X | 초안 제공 (방문일 11/1로 가정) |
 | gyeonggi-chonkangs-best10.md | 경기도 촌캉스 숙소 BEST 10 (겨울판) | O (여기어때) | 발행됨 (224467407488) — 상위노출·예약 다수, 제목 '11월'로 12월 조회 하락 |
-| gyeonggi-chonkangs-winter-2.md | 겨울 촌캉스 2편 (솥뚜껑·사우나·자쿠지·가성비, 사용자 유입 키워드 기반) | O (여기어때 4) | 초안 (12/18) — 석곡리268 실제 방문 여부·쿠폰팩 교체 확인 |
+| gyeonggi-chonkangs-winter-2.md | 겨울 촌캉스 2편 (솥뚜껑·사우나·자쿠지·가성비, 사용자 유입 키워드 기반) | O (여기어때 4) | 초안 (12/18) — 1편과 숙소 중복 0으로 수정, 쿠폰팩 교체 확인 |
 | yellowballoon-tours.md | 노랑풍선 당일 버스투어 + 시티투어 | X | 미발행 → korea-day-bus-tour-winter.md로 통합 |
 | incheon-jeil-fishing.md | 인천제일바다낚시 | X | 발행됨 |
 | korea-grand-festival-travel.md | 코리아 그랜드 페스티벌 여행 혜택 | X | 발행됨 (224468399778). 남은 것: "내일" → 날짜로, 기준일 문구, 네이버 항공 조건 보강 |
