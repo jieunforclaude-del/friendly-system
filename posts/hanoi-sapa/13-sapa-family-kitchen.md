@@ -1,3 +1,4 @@
+<!-- 발행 완료 2026-12-28: https://blog.naver.com/pothun0504/224534084765 (비수익, 구글맵 maps.app.goo.gl/wA9sUHTdoLVZ8p528 ×2). 구글맵 카드 주소는 08B Hoàng Diệu (본문 06B → 수정 권고) -->
 <!-- 하노이·사파 시리즈 ⑬ 사파 비빔밥 식당 (고산병 낫게 해준 곳) — 메모 단계 (2026-12-27)
 식당: Family Kitchen & Café (간판: "European-Asia-VietNamese Food"), 사파 시내. 입구 돌계단 올라감(Please go upstairs)
 간판 정보(사진 10): 영업 7:30-22:00 표지 / Payment by Card / 한국음식 보드: 김치찌개 165,000vnd, 비빔밥 185,000vnd, 삼겹살(2인 이상) ~245,000vnd, 슈바인스학세 ~455,000vnd, "수제 양배추 절임 제공"(보드 글씨 흐려 금액 사용자 확인 필요)
