@@ -1,3 +1,4 @@
+<!-- 발행: https://blog.naver.com/pothun0504/224539489969 (2027-01-01) / 클룩 3ha.in/r/1224374 ×2, 세시간전 클룩 시크릿혜택 3ha.in/r/1225753 ×2, 구글맵 maps.app.goo.gl/brB6VebjzQcnKVSw5 / 할인코드 2701~2703 블록 포함(4월 교체) / 확인 시 첫 사진 날짜 스탬프 노출 → 교체 권장 -->
 <!-- 하노이·사파 시리즈 사파 알파인코스터 — 메모 단계 (2026-12-28, 사용자 선택)
 HANDOFF 원래 계획: "⑬모아나 사파·알파인코스터" (모아나 사파 같이 다룰지 사용자 확인)
 수익 후보: 클룩 activity 43346 "[Klook Exclusive] Mong Village Alpine Coaster Experience in Sa Pa" (Direct Entry 옵션 등). 세시간전 링크 사용자에게 받기
